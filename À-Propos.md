@@ -10,7 +10,7 @@ Caterina Bosi - 300214914
 ## Information du client
 Kyle Ingram
 <br/>kyle.k.ingram@gmail.com
-<br/>Affiliation: Entraîneur de soccer compétitif. Mélina Rochon entraîne avec lui. Ils coachent des équipes de DC1 GU15 et Régionale BU16. 
+<br/>Affiliation: Entraîneur de soccer compétitif. Mélina Rochon entraîne avec lui. Ils sont des entraîneurs pour West Ottawa Soccer Club (WOSC).  
 
 # Informations sur le projet
 
