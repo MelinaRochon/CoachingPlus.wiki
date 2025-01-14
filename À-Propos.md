@@ -1,16 +1,16 @@
 
 ## Étudiants
 Mélina Rochon - 300238765
-</br>mroch072@uottawa.ca
-</br></br>
+<br/>mroch072@uottawa.ca
+
 Caterina Bosi - 300214914
-</br>cbosi019@uottawa.ca
+<br/>cbosi019@uottawa.ca
 
 
 ## Information du client
 Kyle Ingram
-</br>kyle.k.ingram@gmail.com
-</br>Affiliation: Entraîneur de soccer compétitif. Mélina Rochon entraîne avec lui. Ils coachent les équipes de DC1 GU15 et Régionale BU16. 
+<br/>kyle.k.ingram@gmail.com
+<br/>Affiliation: Entraîneur de soccer compétitif. Mélina Rochon entraîne avec lui. Ils coachent les équipes de DC1 GU15 et Régionale BU16. 
 
 
 ## Titre du projet 
