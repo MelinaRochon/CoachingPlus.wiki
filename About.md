@@ -11,7 +11,7 @@ Caterina Bosi - 300214914
 Kyle Ingram - Competitive Soccer Coach
 <br/>kyle.k.ingram@gmail.com
 <br/>Affiliation: Mélina Rochon coaches with him. They are both coaches for the West Ottawa Soccer Club (WOSC). 
-<br/>Meetings with the client will take place in hybrid mode. Virtually on Zoom/Teams and in person.  
+<br/><br/>Meetings with the client will take place in hybrid mode. Virtually on Zoom/Teams and in person.  
 
 # Project Information
 
