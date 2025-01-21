@@ -1,10 +1,15 @@
 
-## Students
-Mélina Rochon - 300238765
-<br/>mroch072@uottawa.ca
-
+## Team members and Roles
 Caterina Bosi - 300214914
-<br/>cbosi019@uottawa.ca
+<br/>[cbosi019@uottawa.ca](mailto:cbosi019@uottawa.ca)
+<br/>Enrolled in a COOP program
+<br/>Co-Project Manager - Communication with academic personnel
+
+<br/>Mélina Rochon - 300238765
+<br/>[mroch072@uottawa.ca](mailto:mroch072@uottawa.ca)
+<br/>Enrolled in a COOP program
+<br/>Co-Project Manager - Communication with the client
+
 
 
 ## Client Information
