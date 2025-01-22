@@ -51,6 +51,13 @@ An easy-to-use IOS application that is compatible with an Apple Watch. A coach c
 Throughout the capstone project, we will maintain regular communication with our client., holding weekly meetings and check-ins. Feedback will be gathered and integrated into our process. A meeting workbook will be updated weekly to track progress on meetings and our work. We are dedicated to keeping our wiki up to date and adhering to our schedule. By the end of the SEG 4910/4911 course, we aim to demonstrate efficient coding skills in the languages used for this project, effectively explain our application, and reflect on valuable lessons learned from our experiences.
 
 ## Expected/Anticipated Architecture
+#### IOS and Dependant Watch OS Application
+* SwiftUI and UIKit for the UI
+* Possibly SwitchData
+* Possibly C & C++ Languages
+#### Server and Database
+* Unsure for now. We will discuss this during our first meeting with the TA and provide an update thereafter. 
+* Optional: Xcode Cloud and CloudKit to save local data
 
 ## Anticipated Risks
 Risks we anticipate during this project include software and AI difficulties, WatchOS compatibility challenges, material and tool unavailability or costliness, platform synchronization problems and deployment issues. 
