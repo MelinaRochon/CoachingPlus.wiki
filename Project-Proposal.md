@@ -1,20 +1,20 @@
-##Outline
+## Outline
 
-##Team Members and Their Roles
+## Team Members and Their Roles
 
-##Customer information
+## Customer information
 
-##Objectives
-###Benefits to the customer
-###Key things to accomplish
-###Criteria for success
+## Objectives
+### Benefits to the customer
+### Key things to accomplish
+### Criteria for success
 
-##Expected/Anticipated Architecture
+## Expected/Anticipated Architecture
 
-##Anticipated Risks
+## Anticipated Risks
 
-##Legal and Social Issues
+## Legal and Social Issues
 
-##Initial Plans for First Release
+## Initial Plans for First Release
 
 ##Tool Setup
