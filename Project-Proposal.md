@@ -82,7 +82,7 @@ Here are some of the few legal and social issues that we may encounter during th
 * Third-party Services Violations
 
 ## Initial Plans for First Release
-
+Link to the [requirements table](https://docs.google.com/spreadsheets/d/1CJLT4SDs5RpLbq5pJTH5_5ZhLUJabJ3lFq47XQgImNg/edit?usp=sharing ) (will be updated when necessary)
 ## Tool Setup
 
 
