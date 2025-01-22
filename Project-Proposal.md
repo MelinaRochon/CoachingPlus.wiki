@@ -87,7 +87,7 @@ Link to the [requirements table](https://docs.google.com/spreadsheets/d/1CJLT4SD
 
 
 ## Optional Functionalities
-Here is a list of some ideas that could be implemented if time permits us:
+Here is a list of some ideas that could be implemented if time permits:
 * Statistics filtered by AI on the player’s profile (comments good/not, analyze…)
 * Compatible with other non-apple devices (Android…)
 * Multi-sport use (integrate hockey, basketball, etc.) 
