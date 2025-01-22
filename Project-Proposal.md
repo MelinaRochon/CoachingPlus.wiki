@@ -53,6 +53,17 @@ Throughout the capstone project, we will maintain regular communication with our
 ## Expected/Anticipated Architecture
 
 ## Anticipated Risks
+Risks we anticipate during this project include software and AI difficulties, WatchOS compatibility challenges, material and tool unavailability or costliness, platform synchronization problems and deployment issues. 
+<br/><br/>
+Firstly, we will need to use text-to-speech software and possibly AI, and might get inexact results from it. We are dedicated to doing everything we can to ensure the transcript or other generated data is accurate and useful. 
+<br/><br/>
+Another risk that we anticipate is that making our IOS application available on a Watch OS might be challenging. By using integrated Apple tools, we are hoping that it will make the process easier. As our goal is to have a fully functional application on both IOS and Watch OS devices by the end of December 2025, we are committed to making both work properly. 
+<br/><br/>
+Next, since we envision a fully functioning application to be used by the public, we might need to procure some extra material to ensure proper data safety and performance. Many of the tools, materials and web servers on the internet are costly, which might be an issue in the next few months. However, we are dedicated to developing a professional-grade application despite the cost of the equipment, whether we use it or not. 
+<br/><br/>
+Furthermore, not everyone on the team has a Macbook. Therefore, this might complicate things, as software and tools might not always be compatible with specific operating systems. To do so, a virtual machine will be downloaded on the Windows PC, which will be used to develop the IOS application as our code editor requires MacOS. There is a risk that this becomes difficult and time-consuming, but we have tools at hand that will help synchronize our devices.
+<br/><br/>
+Finally, we are developing an IOS application and are inexperienced in this aspect. It is possible we encounter problems when it comes time to deploy our application to the App Store. However, we will take the necessary steps to ensure our application is fully functional and ready to be used by the public by the end of December 2025. 
 
 ## Legal and Social Issues
 
