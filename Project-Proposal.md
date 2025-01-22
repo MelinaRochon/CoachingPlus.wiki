@@ -86,7 +86,7 @@ Here are some of the few legal and social issues that we may encounter during th
 ## Tool Setup
 
 
-## Optional Functionalities If Time Permits + If Scope is too limited
+## Optional Functionalities
 Here is a list of some ideas that could be implemented if time permits us:
 * Statistics filtered by AI on the player’s profile (comments good/not, analyze…)
 * Compatible with other non-apple devices (Android…)
