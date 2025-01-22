@@ -84,3 +84,15 @@ Here are some of the few legal and social issues that we may encounter during th
 ## Initial Plans for First Release
 
 ## Tool Setup
+
+
+## Optional Functionalities If Time Permits + If Scope is too limited
+Here is a list of some ideas that could be implemented if time permits us:
+* Statistics filtered by AI on the player’s profile (comments good/not, analyze…)
+* Compatible with other non-apple devices (Android…)
+* Multi-sport use (integrate hockey, basketball, etc.) 
+* Allow a player to respond in a comment section to a coaching point
+* Team Chat to share insights between the team
+* Game Schedule Planner
+* Parents portal
+* Player of the match selection + celebration email
