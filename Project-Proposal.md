@@ -73,6 +73,13 @@ Furthermore, not everyone on the team has a Macbook. Therefore, this might compl
 Finally, we are developing an IOS application and are inexperienced in this aspect. It is possible we encounter problems when it comes time to deploy our application to the App Store. However, we will take the necessary steps to ensure our application is fully functional and ready to be used by the public by the end of December 2025. 
 
 ## Legal and Social Issues
+Here are some of the few legal and social issues that we may encounter during the development of our application or post-deployment:
+* Security and Data Privacy (emails, names, video footage, etc.)
+* Copyrights (Brand name, Materials and tools used, etc.)
+* Social Issues (Cyber-Bullying, discriminatory comments, etc.)
+* Property Rights (Team logos, player images, match footage without permission)
+* Licensing (e.g. scores and statistics)
+* Third-party Services Violations
 
 ## Initial Plans for First Release
 
