@@ -29,7 +29,9 @@ Kyle Ingram - Competitive Soccer Coach
 ## Objectives
 ### Benefits to the customer
 There will be many user benefits to using our application. First, it will serve as a powerful tool for coaches to provide real-time feedback to players during soccer games. With just a few clicks, coaches will be able to efficiently record coaching points, making it far more user-friendly and cost-effective than other coaching tools that are expensive, complex, and require subscriptions. Additionally, it will eliminate the need for remembering or writing feedback on paper, simplifying the process of gathering insights for players. 
+<br/><br/>
 Secondly, the app will not require an external camera and will be able to connect seamlessly to multiple devices. By using a simple tripod, coaches will record games directly through the app on a phone or tablet. Furthermore, the application will integrate with mobile devices and an Apple Watch, making feedback more intuitive and easily accessible for players.
+<br/><br/>
 Lastly, the app will capture both audio coaching points and video footage, highlighting key moments automatically. These moments will begin a set number of seconds before and end a set number of seconds after the coach starts and stops recording, inspired by YouTube-style highlights. Additionally, key moments will be able to be filtered by player names, allowing players to review personalized feedback on their profiles at a later time.
 
 ### Key things to accomplish
