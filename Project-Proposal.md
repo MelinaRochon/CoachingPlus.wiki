@@ -9,13 +9,44 @@ During the game, the coach could press the button on their watch and speak into 
 At the end of the match, the coach can access the transcript of his comments and filter it as they please (ex. keywords, time of recording). He can also manage and check comments on players' profiles. Using the footage taken, the coach could also get replays of moments where comments were added, and see key moments of the game. 
 
 ## Team Members and Roles
+Caterina Bosi - 300214914
+<br/>[cbosi019@uottawa.ca](mailto:cbosi019@uottawa.ca)
+<br/>Enrolled in a COOP program
+<br/>Co-Project Manager - Communication with academic personnel
 
-## Customer information
+<br/>Mélina Rochon - 300238765
+<br/>[mroch072@uottawa.ca](mailto:mroch072@uottawa.ca)
+<br/>Enrolled in a COOP program
+<br/>Co-Project Manager - Communication with the client
+
+
+## Client Information
+Kyle Ingram - Competitive Soccer Coach
+<br/>kyle.k.ingram@gmail.com
+<br/>Affiliation: Mélina Rochon coaches with him. They are both coaches for the West Ottawa Soccer Club (WOSC). 
+<br/><br/>Meetings with the client will take place in hybrid mode. Virtually on Zoom/Teams and in person.
 
 ## Objectives
 ### Benefits to the customer
+There will be many user benefits to using our application. First, it will serve as a powerful tool for coaches to provide real-time feedback to players during soccer games. With just a few clicks, coaches will be able to efficiently record coaching points, making it far more user-friendly and cost-effective than other coaching tools that are expensive, complex, and require subscriptions. Additionally, it will eliminate the need for remembering or writing feedback on paper, simplifying the process of gathering insights for players. 
+Secondly, the app will not require an external camera and will be able to connect seamlessly to multiple devices. By using a simple tripod, coaches will record games directly through the app on a phone or tablet. Furthermore, the application will integrate with mobile devices and an Apple Watch, making feedback more intuitive and easily accessible for players.
+Lastly, the app will capture both audio coaching points and video footage, highlighting key moments automatically. These moments will begin a set number of seconds before and end a set number of seconds after the coach starts and stops recording, inspired by YouTube-style highlights. Additionally, key moments will be able to be filtered by player names, allowing players to review personalized feedback on their profiles at a later time.
+
 ### Key things to accomplish
+Here is a list of key things to accomplish in order of priority:
+* Frontend UI + Backend
+* Voice Recording - Use of speech-to-text software
+* An app that is compatible with IOS (iPhone + Apple Watch)
+* Video Recording
+* Key Frames Moments (video + audio recordings synched up together)
+* Filters + Settings for the UI
+* Coach and Player profiles
+
 ### Criteria for success
+## Project success criterias:
+An easy-to-use IOS application that is compatible with an Apple Watch. A coach can create an account and register his team(s) as well as his players. The app allows a recording session to be started (with video recording optional), where coaches can record coaching points from their watch/device. A collection of transcribed coaching points (with video attached optionally) is found at the end of the game. These coaching points are assigned to the player associated with the feedback. Coaches are able to send/share a transcript of the feedback through the application, or through other communication methods. A player is able to create an account to see his personal feedback. The application is available in the app store, free of charge (for now).
+## Personal success criterias:
+Throughout the capstone project, we will maintain regular communication with our client., holding weekly meetings and check-ins. Feedback will be gathered and integrated into our process. A meeting workbook will be updated weekly to track progress on meetings and our work. We are dedicated to keeping our wiki up to date and adhering to our schedule. By the end of the SEG 4910/4911 course, we aim to demonstrate efficient coding skills in the languages used for this project, effectively explain our application, and reflect on valuable lessons learned from our experiences.
 
 ## Expected/Anticipated Architecture
 
