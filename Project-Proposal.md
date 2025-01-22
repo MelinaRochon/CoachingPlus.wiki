@@ -83,7 +83,15 @@ Here are some of the few legal and social issues that we may encounter during th
 
 ## Initial Plans for First Release
 Link to the [requirements table](https://docs.google.com/spreadsheets/d/1CJLT4SDs5RpLbq5pJTH5_5ZhLUJabJ3lFq47XQgImNg/edit?usp=sharing ) (will be updated when necessary)
+
 ## Tool Setup
+* Xcode as the code editor. It will be used for development and testing
+* For Windows PC, use of Oracle VirtualBox to access MacOS
+* Personal iPhones and Apple Watches for testing purposes. Simulators on XCode will also be used for testing
+* Programming languages and required libraries/APIs
+* Google Drive to store all the necessary documents for this project
+* Teams and Zoom for client and team meetings
+* Other. 
 
 
 ## Optional Functionalities
