@@ -43,9 +43,9 @@ Here is a list of key things to accomplish in order of priority:
 * Coach and Player profiles
 
 ### Criteria for success
-## Project success criterias:
+#### Project success criterias:
 An easy-to-use IOS application that is compatible with an Apple Watch. A coach can create an account and register his team(s) as well as his players. The app allows a recording session to be started (with video recording optional), where coaches can record coaching points from their watch/device. A collection of transcribed coaching points (with video attached optionally) is found at the end of the game. These coaching points are assigned to the player associated with the feedback. Coaches are able to send/share a transcript of the feedback through the application, or through other communication methods. A player is able to create an account to see his personal feedback. The application is available in the app store, free of charge (for now).
-## Personal success criterias:
+#### Personal success criterias:
 Throughout the capstone project, we will maintain regular communication with our client., holding weekly meetings and check-ins. Feedback will be gathered and integrated into our process. A meeting workbook will be updated weekly to track progress on meetings and our work. We are dedicated to keeping our wiki up to date and adhering to our schedule. By the end of the SEG 4910/4911 course, we aim to demonstrate efficient coding skills in the languages used for this project, effectively explain our application, and reflect on valuable lessons learned from our experiences.
 
 ## Expected/Anticipated Architecture
