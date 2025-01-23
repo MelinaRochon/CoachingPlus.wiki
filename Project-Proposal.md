@@ -89,6 +89,7 @@ Link to the [requirements table](https://docs.google.com/spreadsheets/d/1CJLT4SD
 * For Windows PC, use of Oracle VirtualBox to access MacOS
 * Personal iPhones and Apple Watches for testing purposes. Simulators on XCode will also be used for testing
 * Programming languages and required libraries/APIs
+* Git and Github for version control system 
 * Google Drive to store all the necessary documents for this project
 * Teams and Zoom for client and team meetings
 * Other. 
