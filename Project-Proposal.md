@@ -82,6 +82,14 @@ Here are some of the few legal and social issues that we may encounter during th
 * Third-party Services Violations
 
 ## Initial Plans for First Release
+We will develop our application by iteration, using Agile as our development model. We will do sprints of 2 weeks in length, ensuring we get our work done and progress well!
+<br/><br/>
+By the end of the winter semester, we expect to be done with the user interface and local database integration, as well as implementing the voice-to-text functionality. Next, coach and players' profiles will be added. If time permits, we will start the video footage architecture. 
+<br/><br/>
+The fall semester, we will mainly be perfecting and refining our work and doing thorough testing. We will ensure that the video footage functionality is finished and add the option to reply to a coaching point (footage sent to the player from the coach). The functional database will be completed. If time permits, we will add extra functionalities to perfect our application. You may find a list of these ideas below. 
+<br/><br/>
+Here’s the link to our up to date [progress calendar](https://docs.google.com/spreadsheets/d/1TlsZFeizyludfOE0fNt_GYr6_eiEs3U6bqNwhi4r7sg/edit?usp=sharing ).   
+<br/>
 Link to the [requirements table](https://docs.google.com/spreadsheets/d/1CJLT4SDs5RpLbq5pJTH5_5ZhLUJabJ3lFq47XQgImNg/edit?usp=sharing ) (will be updated when necessary)
 
 ## Tool Setup
