@@ -86,7 +86,7 @@ We will develop our application by iteration, using Agile as our development mod
 <br/><br/>
 By the end of the winter semester, we expect to be done with the user interface and local database integration, as well as implementing the voice-to-text functionality. Next, coach and players' profiles will be added. If time permits, we will start the video footage architecture. 
 <br/><br/>
-The fall semester, we will mainly be perfecting and refining our work and doing thorough testing. We will ensure that the video footage functionality is finished and add the option to reply to a coaching point (footage sent to the player from the coach). The functional database will be completed. If time permits, we will add extra functionalities to perfect our application. You may find a list of these ideas below. 
+The fall semester, we will mainly be perfecting and refining our work through thorough testing. We will ensure that the video footage functionality is finished and add the option to reply to a coaching point (footage sent to the player from the coach). The functional database will be completed. If time permits, we will add extra functionalities to perfect our application. You may find a list of these ideas below. 
 <br/><br/>
 Here’s the link to our up to date [progress calendar](https://docs.google.com/spreadsheets/d/1TlsZFeizyludfOE0fNt_GYr6_eiEs3U6bqNwhi4r7sg/edit?usp=sharing ).   
 <br/>
