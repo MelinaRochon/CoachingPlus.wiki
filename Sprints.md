@@ -4,4 +4,5 @@
 ## Sprint 1 - January 21st to February 4th 2025
 * Finished setting up dev environment 
 * Created IOS project
-* Finished wireframes + showed client
+* Finished wireframes
+* Met with client + got feedback on wireframes
