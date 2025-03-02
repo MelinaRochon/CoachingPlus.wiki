@@ -11,7 +11,7 @@ Stores general information about **coaches and players**.
 | `role`      | ENUM('COACH', 'PLAYER') | Defines if user is a coach or player |
 | `created_at` | TIMESTAMP   | When the user was created          |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - Coaches and players are connected to teams **via join tables**.
  
 ---
@@ -25,7 +25,7 @@ Stores teams.
 | `name`      | VARCHAR(255) | Team name                   |
 | `created_at` | TIMESTAMP | When the team was created      |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - Teams are connected to **coaches** and **players** via join tables.
  
 ---
@@ -39,7 +39,7 @@ Links **coaches** to their **teams** (Many-to-Many).
 | `team_id`   | UUID (FK) | References the **team**           |
 | `created_at` | TIMESTAMP | When the relation was created    |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - A **coach** can manage multiple **teams**.
 - A **team** can have multiple **coaches**.
  
@@ -54,7 +54,7 @@ Links **players** to their **teams** (Many-to-Many).
 | `team_id`   | UUID (FK) | References the **team**           |
 | `created_at` | TIMESTAMP | When the relation was created    |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - A **player** can be in multiple **teams**.
 - A **team** can have multiple **players**.
  
@@ -72,7 +72,7 @@ Stores game details.
 | `location`  | VARCHAR(255) | Where the game was played  |
 | `created_at` | TIMESTAMP  | When the record was created   |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - A **game** is linked to one **team**.
  
 ---
@@ -89,7 +89,7 @@ Stores **video footage** of games.
 | `duration`   | INT       | Duration of the recording in seconds       |
 | `created_at` | TIMESTAMP  | When the video was uploaded               |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - Each **recording** belongs to a **game**.
  
 ---
@@ -106,12 +106,12 @@ Stores **coaches' comments** on specific parts of a recording.
 | `comment`    | TEXT      | The actual comment                      |
 | `created_at` | TIMESTAMP  | When the comment was added              |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - A **coach** can leave multiple comments on a **recording**.
  
 ---
  
-## **👍 Likes & Reactions Table** *(Optional)*
+## **Likes & Reactions Table**
 Allows **players and coaches** to react to **comments or recordings**.
  
 | Column Name  | Type       | Description                        |
@@ -123,7 +123,7 @@ Allows **players and coaches** to react to **comments or recordings**.
 | `target_id` | UUID (FK) | References the **comment or recording** |
 | `created_at` | TIMESTAMP  | When the reaction was made       |
  
-🔹 **Relationships:**  
+**Relationships:**  
 - Users can react to **comments** and **recordings**.
  
 ---
