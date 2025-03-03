@@ -1,138 +1,163 @@
+# **UML Diagram**
+![GameFrameUML_whitebackground drawio](https://github.com/user-attachments/assets/8731c6cb-37a9-4636-9cb1-31f7c37cac11)
+
+# **Database Tables based on UML**
 ## **Users Table**
-Stores general information about **coaches and players**.
- 
-| Column Name  | Type         | Description                          |
-|-------------|-------------|--------------------------------------|
-| `id`        | UUID (PK)    | Unique identifier for the user      |
-| `first_name` | VARCHAR(255) | First name                          |
-| `last_name`  | VARCHAR(255) | Last name                           |
-| `email`      | VARCHAR(255) | User's email                        |
-| `password`   | VARCHAR(255) | Hashed password                     |
-| `role`      | ENUM('COACH', 'PLAYER') | Defines if user is a coach or player |
-| `created_at` | TIMESTAMP   | When the user was created          |
- 
-**Relationships:**  
-- Coaches and players are connected to teams **via join tables**.
- 
+Stores **coaches and players**.
+
+| Column Name    | Type            | Description                      |
+|---------------|----------------|----------------------------------|
+| `id`          | UUID (PK)       | Unique identifier for the user  |
+| `firstName`   | string          | First name                      |
+| `lastName`    | string          | Last name                       |
+| `dateOfBirth` | timestamp       | Date of birth                   |
+| `phoneNumber` | string          | Contact number                  |
+| `country`     | string          | Country of residence            |
+| `role`        | UserRoleEnum    | User's role (`Coach` or `Player`) |
+
 ---
- 
-## **Teams Table**
-Stores teams.
- 
-| Column Name  | Type       | Description                      |
-|-------------|-----------|----------------------------------|
-| `id`        | UUID (PK) | Unique identifier for the team  |
-| `name`      | VARCHAR(255) | Team name                   |
-| `created_at` | TIMESTAMP | When the team was created      |
- 
-**Relationships:**  
-- Teams are connected to **coaches** and **players** via join tables.
- 
+
+## **UserLoginInfo Table**
+Stores **authentication credentials** for users.
+
+| Column Name   | Type            | Description                      |
+|--------------|----------------|----------------------------------|
+| `userId`     | UUID (PK, FK)   | References `Users(id)`          |
+| `email`      | string          | Unique email for login          |
+| `password`   | string          | Hashed password                 |
+| `photoURL`   | string          | Profile photo                   |
+
 ---
- 
-## **Coach_Team Table**
-Links **coaches** to their **teams** (Many-to-Many).
- 
-| Column Name  | Type       | Description                        |
-|-------------|-----------|------------------------------------|
-| `coach_id`  | UUID (FK) | References the **coach** (User)   |
-| `team_id`   | UUID (FK) | References the **team**           |
-| `created_at` | TIMESTAMP | When the relation was created    |
- 
-**Relationships:**  
-- A **coach** can manage multiple **teams**.
-- A **team** can have multiple **coaches**.
- 
+
+## **Coach Table**
+Stores **coaches' information**.
+
+| Column Name      | Type                    | Description                      |
+|-----------------|------------------------|----------------------------------|
+| `id`           | UUID (PK, FK)           | References `Users(id)`          |
+| `membershipType` | MembershipEnum         | Membership level (`Free`, `Plus`, `Premium`) |
+
 ---
- 
-## **Player_Team Table**
-Links **players** to their **teams** (Many-to-Many).
- 
-| Column Name  | Type       | Description                        |
-|-------------|-----------|------------------------------------|
-| `player_id` | UUID (FK) | References the **player** (User)  |
-| `team_id`   | UUID (FK) | References the **team**           |
-| `created_at` | TIMESTAMP | When the relation was created    |
- 
-**Relationships:**  
-- A **player** can be in multiple **teams**.
-- A **team** can have multiple **players**.
- 
+
+## **Player Table**
+Stores **player-specific attributes**.
+
+| Column Name     | Type         | Description                          |
+|---------------|-------------|--------------------------------------|
+| `id`         | UUID (PK, FK) | References `Users(id)`              |
+| `jerseyNum`  | number       | Player's jersey number               |
+| `nickname`   | string       | Nickname                             |
+| `gender`     | GenderEnum   | Player's gender (`Female`, `Male`, `Other`) |
+| `guardianName` | string       | Parent/Guardian Name                 |
+| `guardianEmail` | string       | Guardian Email                      |
+| `guardianPhone` | string       | Guardian Phone Number               |
+
 ---
- 
-## **Games Table**
-Stores game details.
- 
-| Column Name  | Type       | Description                      |
-|-------------|-----------|----------------------------------|
-| `id`        | UUID (PK) | Unique identifier for the game  |
-| `team_id`   | UUID (FK) | References the **team**         |
-| `opponent`  | VARCHAR(255) | Opponent's team name         |
-| `date`      | DATE      | Date of the game               |
-| `location`  | VARCHAR(255) | Where the game was played  |
-| `created_at` | TIMESTAMP  | When the record was created   |
- 
-**Relationships:**  
-- A **game** is linked to one **team**.
- 
+
+## **Team Table**
+Stores **team information**.
+
+| Column Name    | Type         | Description                      |
+|--------------|-------------|----------------------------------|
+| `id`        | UUID (PK)   | Unique identifier for the team  |
+| `name`      | string      | Team name                     |
+| `sport`     | string      | Type of sport                 |
+| `logoURL`   | string      | Logo image URL                |
+| `colour`    | string      | Team color                    |
+| `gender`    | GenderEnum  | Team gender category (`Female`, `Male`) |
+| `ageGrpEnum` | string      | Age group                     |
+| `accessCode` | string (Unique) | Code to join team |
+
 ---
- 
-## **Recordings Table**
-Stores **video footage** of games.
- 
+
+## **Coach-Team (Many-to-Many)**
+Stores **coaches assigned to teams**.
+
+| Column Name  | Type       | Description                    |
+|-------------|-----------|--------------------------------|
+| `coachId`   | UUID (FK) | References `Coach(id)`         |
+| `teamId`    | UUID (FK) | References `Team(id)`          |
+
+---
+
+## **Player-Team (Many-to-Many)**
+Stores **players assigned to teams**.
+
+| Column Name  | Type       | Description                    |
+|-------------|-----------|--------------------------------|
+| `playerId`  | UUID (FK) | References `Player(id)`        |
+| `teamId`    | UUID (FK) | References `Team(id)`          |
+
+---
+
+## **Game Table**
+Stores **game details**.
+
+| Column Name         | Type         | Description                         |
+|-------------------|-------------|-------------------------------------|
+| `id`             | UUID (PK)   | Unique identifier for the game    |
+| `title`          | string      | Game title                        |
+| `duration`       | timestamp   | Game duration                     |
+| `location`       | string      | Where the game was played         |
+| `scheduledTime`  | timestamp   | Scheduled game time               |
+| `startTime`      | timestamp   | Actual game start time            |
+| `timeBeforeFeedback` | timestamp | Time before feedback is allowed |
+| `timeAfterFeedback` | timestamp | Time after feedback is allowed |
+| `recordingReminder` | boolean    | Reminder for recording            |
+| `teamId`         | UUID (FK)   | References `Team(id)`             |
+
+---
+
+## **FullGameVideoRecording Table**
+Stores **full-game video recordings**.
+
 | Column Name   | Type       | Description                                |
 |--------------|-----------|--------------------------------------------|
 | `id`         | UUID (PK) | Unique identifier for the recording        |
-| `game_id`    | UUID (FK) | References the **game**                    |
-| `uploaded_by`| UUID (FK) | References the **user** (coach/player)     |
-| `file_url`   | TEXT      | Storage location of the video file         |
-| `duration`   | INT       | Duration of the recording in seconds       |
-| `created_at` | TIMESTAMP  | When the video was uploaded               |
- 
-**Relationships:**  
-- Each **recording** belongs to a **game**.
- 
+| `gameId`     | UUID (FK, UNIQUE) | References `Game(id)`       |
+| `uploadedBy` | UUID (FK) | References `Users(id)`                     |
+| `fileURL`    | string    | Storage location of the video file         |
+| `startTime`  | timestamp | Actual start time of the recording         |
+| `duration`   | number    | Duration of the full game video            |
+
 ---
- 
-## **Commentary Table**
-Stores **coaches' comments** on specific parts of a recording.
- 
-| Column Name   | Type       | Description                              |
-|--------------|-----------|------------------------------------------|
-| `id`         | UUID (PK) | Unique identifier for the comment       |
-| `recording_id` | UUID (FK) | References the **recording**           |
-| `coach_id`   | UUID (FK) | References the **coach** who commented  |
-| `timestamp`  | INT       | Time in seconds where the comment is made |
-| `comment`    | TEXT      | The actual comment                      |
-| `created_at` | TIMESTAMP  | When the comment was added              |
- 
-**Relationships:**  
-- A **coach** can leave multiple comments on a **recording**.
- 
+
+## **KeyMoment Table**
+Stores **highlighted moments** from games.
+
+| Column Name   | Type       | Description                                  |
+|--------------|-----------|----------------------------------------------|
+| `id`         | UUID (PK) | Unique identifier for the key moment        |
+| `fullGameId` | UUID (FK) | References `FullGameVideoRecording(id)`     |
+| `gameId`     | UUID (FK) | References `Game(id)`                       |
+| `uploadedBy` | UUID (FK) | References `Users(id)`                      |
+| `audioURL`   | string    | Optional voice commentary                   |
+| `startTime`  | timestamp | Start time (in full game recording)         |
+| `endTime`    | timestamp | End time (in full game recording)           |
+
 ---
- 
-## **Likes & Reactions Table**
-Allows **players and coaches** to react to **comments or recordings**.
- 
-| Column Name  | Type       | Description                        |
-|-------------|-----------|------------------------------------|
-| `id`        | UUID (PK) | Unique identifier                 |
-| `user_id`   | UUID (FK) | References the **user**           |
-| `type`      | ENUM('LIKE', 'DISLIKE') | Type of reaction  |
-| `target_type` | ENUM('COMMENT', 'RECORDING') | What was reacted to |
-| `target_id` | UUID (FK) | References the **comment or recording** |
-| `created_at` | TIMESTAMP  | When the reaction was made       |
- 
-**Relationships:**  
-- Users can react to **comments** and **recordings**.
- 
+
+## **Comment Table**
+Stores **comments on key moments**.
+
+| Column Name   | Type       | Description                     |
+|--------------|-----------|---------------------------------|
+| `id`         | UUID (PK) | Unique identifier for the comment |
+| `keyMomentId` | UUID (FK) | References `KeyMoment(id)`    |
+| `uploadedBy` | UUID (FK) | References `Users(id)`         |
+| `comment`    | string    | Text content of the comment    |
+| `createdAt`  | timestamp | Timestamp of the comment       |
+
 ---
- 
-## **Entity Relationships**
-- **Users → Coach_Team** (Many-to-Many): Coaches manage multiple teams.
-- **Users → Player_Team** (Many-to-Many): Players belong to multiple teams.
-- **Games → Teams** (Many-to-One): Each game belongs to a team.
-- **Recordings → Games** (Many-to-One): Each game can have multiple recordings.
-- **Commentary → Recordings** (Many-to-One): Coaches add comments to recordings.
-- **Player Performances → Games, Users** (Many-to-One, Many-to-One): Coaches review players.
- 
+
+## **Transcript Table**
+Stores **transcriptions of key moments**.
+
+| Column Name   | Type        | Description                       |
+|--------------|------------|----------------------------------|
+| `id`         | UUID (PK)  | Unique identifier for transcript |
+| `keyMomentId` | UUID (FK) | References `KeyMoment(id)`      |
+| `transcript` | string     | Transcript content              |
+| `language`   | LanguageEnum | Language of transcript (only `English` for now) |
+| `generatedBy` | TranscriptEnum | How it was generated (`Auto` or `Manual`) |
+| `confidence` | number     | Confidence score for auto-generated transcripts |
