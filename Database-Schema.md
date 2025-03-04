@@ -65,7 +65,7 @@ Stores **team information**.
 | `logoURL`   | string      | Logo image URL                |
 | `colour`    | string      | Team color                    |
 | `gender`    | GenderEnum  | Team gender category (`Female`, `Male`) |
-| `ageGrpEnum` | string      | Age group                     |
+| `ageGroup` | AgeGrpEnum| Age group                     |
 | `accessCode` | string (Unique) | Code to join team |
 
 ---
