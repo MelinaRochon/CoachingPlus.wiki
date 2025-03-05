@@ -1,3 +1,5 @@
+## Sprint 4 - March 4th to March 25th 2025
+
 ## Sprint 3 - February 18th to March 4th 2025
 * Created the db
 * Started implementing user creation in the db and authentification
