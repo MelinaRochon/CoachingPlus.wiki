@@ -1,5 +1,9 @@
 ## Sprint 3 - February 18th to March 4th 2025
-* (Plan) Create the db
+* Created the db
+* Started implementing user creation in the db and authentification
+* Met with client:
+  * Demo of our app so far
+  * Discussion of next steps
 
 ## Sprint 2 - February 4th to February 18th 2025
 * Created view pages
