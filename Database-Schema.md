@@ -35,7 +35,8 @@ Stores **coaches' information**.
 | Column Name      | Type                    | Description                      |
 |-----------------|------------------------|----------------------------------|
 | `id`           | UUID (PK, FK)           | References `Users(id)`          |
-| `membershipType` | MembershipEnum         | Membership level (`Free`, `Plus`, `Premium`) |
+| `teamsCoaching` | Array[string]         | [`teamId1`, `teamId2`]         |
+
 
 ---
 
@@ -51,6 +52,8 @@ Stores **player-specific attributes**.
 | `guardianName` | string       | Parent/Guardian Name                 |
 | `guardianEmail` | string       | Guardian Email                      |
 | `guardianPhone` | string       | Guardian Phone Number               |
+| `teamsEnrolled` | Array[string]         | [`teamId1`, `teamId2`]         |
+
 
 ---
 
@@ -67,6 +70,17 @@ Stores **team information**.
 | `gender`    | GenderEnum  | Team gender category (`Female`, `Male`) |
 | `ageGrp` | string | Age group                     |
 | `accessCode` | string (Unique) | Code to join team |
+
+---
+
+## **TeamMembershipPlan**
+Stores **membership plan for the team**
+| Column Name  | Type       | Description                    |
+|-------------|-----------|--------------------------------|
+| `teamId`    | UUID (FK) | References `Team(id)`          |
+| `dateAdded` | timestamp | Date the membership was added  |
+| `membershipType` | MembershipEnum         | Membership level (`Free`, `Plus`, `Premium`) |
+| `creditCardInfo` | Map(string, string(12-19), timestamp, int(3)) | {`nameOnCard`: string, `cardNumber`: string, `expirationDate`: timestamp, `cvc`: int(3)} |
 
 ---
 
