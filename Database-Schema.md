@@ -70,6 +70,8 @@ Stores **team information**.
 | `gender`    | GenderEnum  | Team gender category (`Female`, `Male`) |
 | `ageGrp` | string | Age group                     |
 | `accessCode` | string (Unique) | Code to join team |
+| `coaches` | [String] | List of coach_id that coaches the team |
+| `players` | [String]? | List of players on the team |
 
 ---
 
