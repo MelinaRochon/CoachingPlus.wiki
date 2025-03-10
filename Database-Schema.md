@@ -115,11 +115,11 @@ Stores **game details**.
 | `title`          | string      | Game title                        |
 | `duration`       | timestamp   | Game duration                     |
 | `location`       | string      | Where the game was played         |
-| `scheduledTime`  | timestamp   | Scheduled game time               |
 | `startTime`      | timestamp   | Actual game start time            |
 | `timeBeforeFeedback` | timestamp | Time before feedback is allowed |
 | `timeAfterFeedback` | timestamp | Time after feedback is allowed |
 | `recordingReminder` | boolean    | Reminder for recording            |
+| `scheduledTimeReminder`  | timestamp   | Scheduled recording game time recording              |
 | `teamId`         | UUID (FK)   | References `Team(id)`             |
 
 ---
