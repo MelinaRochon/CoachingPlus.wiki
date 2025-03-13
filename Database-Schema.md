@@ -177,3 +177,19 @@ Stores **transcriptions of key moments**.
 | `language`   | LanguageEnum | Language of transcript (only `English` for now) |
 | `generatedBy` | TranscriptEnum | How it was generated (`Auto` or `Manual`) |
 | `confidence` | number     | Confidence score for auto-generated transcripts |
+
+
+
+
+## Example of hierarchy
+`
+Teams
+* Games
+* * FullGameVideoRecording (video)
+* * * KeyMoments
+* * Transcript (audio)
+* * Comments 
+* * * transcriptId? 
+* * * keyMomentsId?
+`
+
