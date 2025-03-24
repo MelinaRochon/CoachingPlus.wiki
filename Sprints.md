@@ -1,4 +1,7 @@
 ## Sprint 4 - March 4th to March 25th 2025
+* Linked (almost) all database items to the application
+* Meet with client
+* Meet with TA
 
 ## Sprint 3 - February 18th to March 4th 2025
 * Created the db
