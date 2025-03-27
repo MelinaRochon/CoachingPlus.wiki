@@ -21,6 +21,26 @@ Since we are only a group of two members, we felt more comfortable and efficient
 * Implemented the audio recording button (approx. 1 hour) 
 * Linked the application to Firebase (created models, dtos and managers and linked them to the appropriate pages) (approx. 40 hours) 
 
+**Caterina Bosi (average of 15 hours per week)**
+* Assured proper communication with the TAs and the prof 
+* Landing pages and player-side wireframes (approx. 8 hours)
+* Updated wiki pages on weekly basis after client meetings (approx. 2 hours total) 
+* Landing pages and player-side UI + Linking between pages (approx. 15 hours) 
+* UI page navigation menu (approx. 3 hours) 
+* Linked the application to Firebase (created models, dtos and managers and linked them to the appropriate pages) (approx. 40 hours) 
+
+## Encountered issues
+
+Throughout the semester, we encountered a few issues regarding technical aspects, conception uncertainties and material availability. Here is a list of some of them:
+* One of our team members did not have a Mac computer at the beginning of the semester. Since IOS application development is done exclusively on Apple products, this was a problem. We tried using a virtual machine hosted on a windows computer. Unfortunately, that did not work. To resolve this issue, a friend of ours provided the member with a MacBook for the duration of this project. 
+* We were unsure of which database to use to fulfill our needs. After a meeting with the professor, we decided to use Firebase to store our data and Google Drive to store audio and video files (the url of these files will be stored in Firebase)
+* Initially, we named our project “Coaching Plus”. However, after some research we became aware of other products with the same name. As this could have become a problem in the future, we decided to name our project “GameFrame”. 
+* When a coach added a player to a team, the database schema we chose to follow initially would require the player’s account to already exist, without having the player configure their account first and sign up on their own. To solve this issue, we redesigned our database setup to allow the coach to add temporary players to their team without requiring them to have an account. Once a player signs up with the same email used by the coach and the team access code, they would then be added as a “real” player in our database. 
+* We encountered a navigation bar issue, where we can’t see the navigation bar (with access to all main pages) on certain pages. To fix this issue, we had to change the initializer on a different view page. 
+* Title pages (navigationTitle) were too long, and Apple doesn’t have a functionality to show a title on multiple lines. Therefore, we had to add a field in the database named nickname, and can’t be longer than 10 characters, to solve this issue. 
+* We encountered a few difficulties when it came time to show the correct landing page of the authenticated user. To solve this issue, we added a field in the database, under User, where we would enter the userType (coach or player) when the user signs up. This helped us link the correct main page to the authenticated user. 
+* We also encountered code-related issues. However, we managed to fix 95% of all flagged errors. 
+
 
 ## Documents created
 
@@ -37,3 +57,16 @@ Google drive: link
 Final presentation - Winter: link
 
 Database schema: wiki link
+
+## Have you achieved what you planned for the first semester?
+
+We have mostly achieved everything we had planned initially for the first semester. We have successfully implemented the UI we had planned using Figma wireframes and have connected it with our Firebase database. Here are some of the main functionalities that a coach and a player can execute using our application. 
+
+A user is able to create an account and sign in as a coach or as a player. A coach can add their teams and players, and schedule games. They can start an audio recording, a scheduled game or an impromptu game. A coach can view all transcripts associated with a previous game. 
+
+A player can be added to a team and create their account using their email and a team access code. Once logged in, they can see the teams they are part of. They can also view past and future games played by the team, and the feedback that is assigned to them. They can also add themselves to a team by entering the team access code. 
+
+We are hoping to finish the text-to-speech functionality by April 15th. 
+
+## Plan for the second semester
+For the fall semester, we plan on implementing the watchOS functionality. We will also be doing thorough testing using test cases, unit testing, along with testing in a real environment in a real-time game. We also plan on implementing the video recording functionality (key moments) by the start of the second semester. If time lets us, we would like to focus on the styling of our application. Finally, we are planning on deploying it on the App Store. 
