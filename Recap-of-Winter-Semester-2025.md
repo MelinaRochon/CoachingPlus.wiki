@@ -24,10 +24,16 @@ Since we are only a group of two members, we felt more comfortable and efficient
 
 ## Documents created
 
-* Jira: link
-* Figma: link
-* Requirements list: link 
-* Firebase: link
-* Google drive: link
-* Final presentation - Winter: link
-* Database schema: wiki link
+Jira: link
+
+Figma: link
+
+Requirements list: link 
+
+Firebase: link
+
+Google drive: link
+
+Final presentation - Winter: link
+
+Database schema: wiki link
