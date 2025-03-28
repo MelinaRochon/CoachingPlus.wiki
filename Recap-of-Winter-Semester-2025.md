@@ -45,12 +45,12 @@ Throughout the semester, we encountered a few issues regarding technical aspects
 ## Documents created
 
 Jira: link   
-Figma: link   
-Requirements list: link   
-Firebase: link   
+Figma: [link](https://www.figma.com/proto/MBkmZgCyCSmgIrTXSMx1rM/Untitled?node-id=0-1&t=hA0sr0YLeuzUn1sK-1)   
+Requirements list: [link](https://docs.google.com/spreadsheets/d/1CJLT4SDs5RpLbq5pJTH5_5ZhLUJabJ3lFq47XQgImNg/edit?usp=sharing)   
+Firebase: available on request.   
 Google drive: link   
-Final presentation - Winter: link   
-Database schema: wiki link   
+Final presentation - Winter: [link](https://docs.google.com/presentation/d/19I40HZ4wP6WYJpntovk7Skw03CDA6r5KRGZpbTH4ZW8/edit?usp=sharing)   
+Database schema: [link](https://drive.google.com/file/d/1mxy6GDN8p0g3LNVczYMOt0-c2c5M4O0S/view?usp=sharing)   
 
 ## Have you achieved what you planned for the first semester?
 
