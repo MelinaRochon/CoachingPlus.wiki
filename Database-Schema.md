@@ -90,7 +90,7 @@ Stores **team information**.
 Stores **membership plan for the team**
 | Column Name       | Type           | Description                                  |
 |-------------------|----------------|----------------------------------------------|
-| `id`              | UUID (FK)      | Unique identifier of the document            |
+| `id`              | UUID (PK)      | Unique identifier of the document            |
 | `team_id`         | UUID (FK)      | References `Team(team_id)`                   |
 | `date_added`      | timestamp      | Date the membership was added                |
 | `membership_type` | MembershipEnum | Membership level (`Free`, `Plus`, `Premium`) |
@@ -128,7 +128,7 @@ Stores **full-game video recordings**.
 | `file_url`              | string            | Url that references the location of the video file |
 | `start_time`            | timestamp         | Start time of the recording                        |
 | `end_time`              | timestamp         | End time of the recording                          |
-| `team_id`               | UUID              | References `Team(team_id)`                         |
+| `team_id`               | UUID (FK)         | References `Team(team_id)`                         |
 
 ---
 
@@ -138,7 +138,7 @@ Stores **highlighted moments** from games.
 | Column Name     | Type       | Description                                                               |
 |-----------------|------------|---------------------------------------------------------------------------|
 | `key_moment_id` | UUID (PK)  | Unique identifier for the key moment                                      |
-| `full_game_id`  | UUID (PK)? | References `FullGameVideoRecording(id)` (Optional)                        |
+| `full_game_id`  | UUID? (PK) | References `FullGameVideoRecording(id)` (Optional)                        |
 | `game_id`       | UUID (FK)  | References `Game(game_id)`                                                |
 | `uploaded_by`   | UUID (FK)  | References `Coach(coach_id)`                                              |
 | `audio_url`     | string?    | Url that references the location of the audio voice commentary (Optional) |
@@ -158,7 +158,7 @@ Stores **transcriptions of key moments**.
 | `language`      | LanguageEnum   | Language of transcript (only `English` for now) |
 | `generated_by`. | TranscriptEnum | How it was generated (`Auto` or `Manual`)       |
 | `confidence`    | number         | Confidence score for auto-generated transcripts |
-| `game_id`       | string         | Confidence score for auto-generated transcripts |
+| `game_id`       | UUID (FK)      | Confidence score for auto-generated transcripts |
 
 ---
 
