@@ -44,19 +44,13 @@ Throughout the semester, we encountered a few issues regarding technical aspects
 
 ## Documents created
 
-Jira: link
-
-Figma: link
-
-Requirements list: link 
-
-Firebase: link
-
-Google drive: link
-
-Final presentation - Winter: link
-
-Database schema: wiki link
+Jira: link   
+Figma: link   
+Requirements list: link   
+Firebase: link   
+Google drive: link   
+Final presentation - Winter: link   
+Database schema: wiki link   
 
 ## Have you achieved what you planned for the first semester?
 
