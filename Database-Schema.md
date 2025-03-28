@@ -80,9 +80,9 @@ Stores **team information**.
 | `gender`     | GenderEnum     | Team gender category (`Female`, `Male`, `Mixed`, `Other`)|
 | `age_grp`    | string         | Age group                                                |
 | `access_code`| string (Unique)| Access code to join the team                             |
-| `coaches`    | [String]       | List of Coach(coach_id) that coaches the team            |
-| `players`    | [String]?      | List of Player(player_id) on the team (Optional)         |
-| `invites`    | [String]?      | List of player of type Invite(invite_id) (Optional)      |
+| `coaches`    | [UUID]         | List of Coach(coach_id) that coaches the team            |
+| `players`    | [UUID]?        | List of Player(player_id) on the team (Optional)         |
+| `invites`    | [UUID]?        | List of player of type Invite(invite_id) (Optional)      |
 
 ---
 
