@@ -1,5 +1,5 @@
 # **UML Diagram**
-![GameFrameUML_whitebackground drawio](https://github.com/user-attachments/assets/8731c6cb-37a9-4636-9cb1-31f7c37cac11)
+![GameFrameUML diagram drawio](https://github.com/user-attachments/assets/610a2973-2f41-412a-b152-6f65b59b20fd)
 
 # **Database Tables based on UML**
 ## **Users Table**
@@ -121,8 +121,7 @@ Stores **full-game video recordings**.
 
 | Column Name             | Type              | Description                                        |
 |-------------------------|-------------------|----------------------------------------------------|
-| `id`                    | UUID (PK)         | Unique identifier for the document                 |
-| `fg_video_recording_id` | UUID (PK)         | Unique identifier for the recording                |
+| `id`                    | UUID (PK)         | Unique identifier for the recording and document   |
 | `game_id`               | UUID (FK, UNIQUE) | References `Game(id)`                              |
 | `uploaded_by`           | UUID (FK)         | References `Users(id)`                             |
 | `file_url`              | string            | Url that references the location of the video file |
