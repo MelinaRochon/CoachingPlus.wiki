@@ -162,6 +162,22 @@ Stores **transcriptions of key moments**.
 
 ---
 
+## **Invite Table**
+Stores **player invites** when a coach creates a player manually.
+
+| Column Name       | Type       | Description                                              |
+|-------------------|------------|----------------------------------------------------------|
+| `id`              | UUID (PK)  | Unique identifier for invite                             |
+| `user_doc_id`     | UUID (FK)  | References `User(id)`                                    |
+| `player_doc_id`   | string     | References `Player(id)`                                  |
+| `email`           | string     | Email address of the new player                          |
+| `status`          | StatusEnum | Status of the player's profile (`Pending` or `Accepted`) |
+| `date_invite_sent`| timestamp  | Timestamp of when the invite was sent                    |
+| `date_accepted`   | timestamp? | Timestamp of when the player accepted the offer          |
+| `team_id`         | UUID (FK)  | References `Team(team_id)`                               |
+
+---
+
 ## **Comment Table**
 Stores **comments on key moments**.
 
