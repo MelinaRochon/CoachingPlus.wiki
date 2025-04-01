@@ -16,5 +16,5 @@ To download a package dependency, go to File > Add Package Dependencies... > Ent
 ![Screenshot 2025-04-01 at 1 30 36 AM](https://github.com/user-attachments/assets/56279eef-a686-4ee6-98df-a32021eb178f)
 Make sure all package dependencies are linked to the **GameFrameIOS** target.
 
-## Step 5 - Build the code
+### Step 5 - Build the code
 Build the code once every step is completed successfully. The simulators should be running. 
