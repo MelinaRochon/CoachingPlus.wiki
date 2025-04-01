@@ -1,6 +1,15 @@
+## Sprint 5 - March 25th to April 15th 2025
+* All the database is linked to the application
+* Will be implementing the text-to-speech functionality
+* Will be adding filters to searches & fix the bug with the navigation bar
+* Added all necessary comments and remove unnecessary files & code 
+* Meeting with client
+* Final presentation on April 1st
+
+
 ## Sprint 4 - March 4th to March 25th 2025
 * Linked (almost) all database items to the application
-* Meet with client
+* Meeting with client
 * Meet with TA
 
 ## Sprint 3 - February 18th to March 4th 2025
