@@ -20,6 +20,7 @@ Since we are only a group of two members, we felt more comfortable and efficient
 * Implemented the location input (with the choice of redirecting the user to Apple Maps) (approx. 5 hours) 
 * Implemented the audio recording button (approx. 1 hour) 
 * Linked the application to Firebase (created models, dtos and managers and linked them to the appropriate pages) (approx. 40 hours) 
+* Added comments in main files and updated Model files (20 hours)
 
 **Caterina Bosi (average of 15 hours per week)**
 * Assured proper communication with the TAs and the prof 
