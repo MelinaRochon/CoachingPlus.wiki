@@ -21,3 +21,4 @@ Build the code once every step is completed successfully. The simulators should 
 ** Everything has been tested on the simulators for IOS 18.2
 
 ### Make sure the Info.plist file looks similar to this: 
+<img width="831" height="439" alt="Screenshot 2025-09-16 at 6 06 25 PM" src="https://github.com/user-attachments/assets/6aec5258-291f-444f-be63-dd2b3fe886ad" />
