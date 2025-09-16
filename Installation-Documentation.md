@@ -19,3 +19,5 @@ Make sure all package dependencies are linked to the **GameFrameIOS** target.
 ### Step 5 - Build the code
 Build the code once every step is completed successfully. The simulators should be running. 
 ** Everything has been tested on the simulators for IOS 18.2
+
+### Make sure the Info.plist file looks similar to this: 
