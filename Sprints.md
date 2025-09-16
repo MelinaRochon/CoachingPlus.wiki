@@ -1,4 +1,18 @@
-## Sprint 5 - March 25th to April 15th 2025
+## Fall Semester
+### Sprint 1 - September 15th to September 26th
+* Added all the required edit and remove buttons
+* Fixed the navigation bar on both the coach and the player's side
+* Finish implementing the audio component for the transcriptions (save/fetch/deleted/play&pause)
+* Implemented the text-to-speech functionality
+* Added the feedback for functionality to allow players to get personalized feedback
+* Started implementing the comments section
+* Started implementing the Recent Activity page
+
+
+
+## Winter Semester
+
+### Sprint 5 - March 25th to April 15th 2025
 * All the database is linked to the application
 * Will be implementing the text-to-speech functionality
 * Will be adding filters to searches & fix the bug with the navigation bar
@@ -7,25 +21,25 @@
 * Final presentation on April 1st
 
 
-## Sprint 4 - March 4th to March 25th 2025
+### Sprint 4 - March 4th to March 25th 2025
 * Linked (almost) all database items to the application
 * Meeting with client
 * Meet with TA
 
-## Sprint 3 - February 18th to March 4th 2025
+### Sprint 3 - February 18th to March 4th 2025
 * Created the db
 * Started implementing user creation in the db and authentification
 * Met with client:
   * Demo of our app so far
   * Discussion of next steps
 
-## Sprint 2 - February 4th to February 18th 2025
+### Sprint 2 - February 4th to February 18th 2025
 * Created view pages
 * Finished coach pages (Mélina)
 * Finished landing pages (Caterina)
 * Player views in progress
 
-## Sprint 1 - January 21st to February 4th 2025
+### Sprint 1 - January 21st to February 4th 2025
 * Finished setting up dev environment 
 * Created IOS project
 * Finished wireframes
