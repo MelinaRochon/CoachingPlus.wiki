@@ -8,7 +8,12 @@
 * Started implementing the comments section
 * Started implementing the Recent Activity page
 
-
+### Sprint 2 - September 26th to October 10th
+* Met with Client on September 26th, briefly discussed project - will send demo and get feedback soon
+* Added key moment functionnalities
+* Corrected spacing issues
+* Corrected database schema (added player team info and respective functions)
+* TA meeting October 2nd
 
 ## Winter Semester
 
