@@ -1,7 +1,14 @@
 ## Fall Semester
 
+### Sprint 4 - October 24th to November 7th
+
+### Sprint 3 - October 10th to October 24th
+* Worked on Notfifications page
+* Added Unit Tests and UI Tests (see Test Distribution Summary wiki page)
+* QA Presentation
+
 ### Sprint 2 - September 26th to October 10th
-* Met with Client on September 26th, briefly discussed project - will send demo and get feedback soon
+* Met with Client on September 26th, briefly discussed project
 * Added key moment functionnalities
 * Corrected spacing issues
 * Corrected database schema (added player team info and respective functions)
