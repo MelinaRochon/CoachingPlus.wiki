@@ -1,1 +1,0 @@
-Here are the test cases we have built in order to test our application. Presented during our midterm QA presentation.
