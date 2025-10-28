@@ -19,7 +19,7 @@ It includes every tested module, a brief description of each test, and overall c
 | LocalInviteRepositoryTests | 6 | ✅ High | Full CRUD + invalid path handling |
 | LocalTeamMembershipPlanRepositoryTests | 6 | 🟡 Medium | Could add negative tests for invalid DTO updates |
 | PlayerManagerTests | 21 | ✅ High | Extensive coverage (player, guardian, teams, validation) |
-| PlayerTeamInfoManagerTests | 1 | ⚪️ Low | Only “add” case tested; missing update/delete/invalid cases |
+| PlayerTeamInfoManagerTests | 1 | ✅ High | Only “add” case tested - only one function to test |
 | TeamManagerTests | 28 | ✅ High | Most complete suite with extensive valid + invalid tests |
 | TranscriptManagerTests | 12 | ✅ High | Full CRUD + invalid scenarios |
 | UserManagerTests | 16 | ✅ High | Retrieval + update + invalid cases all covered |
