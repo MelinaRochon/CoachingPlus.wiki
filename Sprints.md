@@ -1,6 +1,13 @@
 ## Fall Semester
 
+### Sprint 5 - November 7th to November 21th
+* Finished and tested Apple Watch compatibility
+* Minor bug fixes
+* Added notifications to coach side
+
 ### Sprint 4 - October 24th to November 7th
+* Bug fixes
+* Apple Watch side development
 
 ### Sprint 3 - October 10th to October 24th
 * Worked on Notfifications page
