@@ -4,6 +4,7 @@
 * Finished and tested Apple Watch compatibility
 * Minor bug fixes
 * Added notifications to coach side
+* Got positive client feedback
 
 ### Sprint 4 - October 24th to November 7th
 * Bug fixes
