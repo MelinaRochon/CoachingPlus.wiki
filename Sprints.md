@@ -1,6 +1,6 @@
 ## Fall Semester
 
-### Sprint 6 - November 21th to December 6th
+### Sprint 6 - November 21th to December 6th (Final Sprint)
 * Worked on quicker loading speed when uploading videos and audios to db
 * Added comment notifications for both coaches and players
 * Embelished UI
