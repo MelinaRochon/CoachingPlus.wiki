@@ -1,4 +1,4 @@
-## Fall Semester 2025
+## Fall Semester
 
 ### Sprint 6 - November 21th to December 6th (Final Sprint)
 * Worked on quicker loading speed when uploading videos and audios to db
@@ -40,7 +40,7 @@
 * Started implementing the comments section
 * Started implementing the Recent Activity page
 
-## Winter Semester 2024
+## Winter Semester
 
 ### Sprint 5 - March 25th to April 15th 2025
 * All the database is linked to the application
