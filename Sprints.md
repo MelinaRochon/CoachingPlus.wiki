@@ -1,5 +1,14 @@
 ## Fall Semester
 
+### Sprint 6 - November 21th to December 6th
+* Worked on quicker loading speed when uploading videos and audios to db
+* Added comment notifications for both coaches and players
+* Embelished UI
+* Minor bug fixes
+* Simulated our application in real-time during a game
+* Got positive feedback from our client + got more suggestions
+* Presented our project to our teachers and peers
+
 ### Sprint 5 - November 7th to November 21th
 * Finished and tested Apple Watch compatibility
 * Added notifications to coach side
