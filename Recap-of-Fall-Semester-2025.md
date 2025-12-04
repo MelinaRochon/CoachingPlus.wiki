@@ -216,6 +216,12 @@ Many core objects were implemented as singletons, which made testing and scaling
 
 
 ## Documents created
+[Project Calendar](https://docs.google.com/spreadsheets/d/1TlsZFeizyludfOE0fNt_GYr6_eiEs3U6bqNwhi4r7sg/edit?usp=sharing)   
+[Figma](https://www.figma.com/proto/MBkmZgCyCSmgIrTXSMx1rM/Untitled?node-id=0-1&t=hA0sr0YLeuzUn1sK-1)   
+[Requirements list](https://docs.google.com/spreadsheets/d/1CJLT4SDs5RpLbq5pJTH5_5ZhLUJabJ3lFq47XQgImNg/edit?usp=sharing)   
+[Final presentation - Fall 2025](https://docs.google.com/presentation/d/1ZbeXSmxv8n1R07vbVgrX0FlF677P5G7EKzfFT2lm2Ug/edit?usp=sharing)   
+[Database schema](https://drive.google.com/file/d/1mxy6GDN8p0g3LNVczYMOt0-c2c5M4O0S/view?usp=sharing)   
+Firebase data available on request. Please contact members.   
 
 ## Final achievements
 Over the course of two semesters, we accomplished a substantial number of technical and design milestones that resulted in a fully functional, multi-platform coaching tool. Our major achievements include:
