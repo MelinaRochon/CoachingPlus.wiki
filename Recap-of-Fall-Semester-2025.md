@@ -7,7 +7,7 @@
 
 
 ## Contribution from each member
-Below are the main contribution from each member. For a more in-depth explanation, please view our Task Tracking Calender.
+Below are the main contribution from each member. For a more in-depth explanation, please view our [Task Tracking Calander](https://docs.google.com/spreadsheets/d/1TlsZFeizyludfOE0fNt_GYr6_eiEs3U6bqNwhi4r7sg/edit?usp=sharing).
 
 ### Mélina
 - Implemented the WatchOS app and connectivity with the IOS app
